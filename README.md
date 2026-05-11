@@ -162,3 +162,269 @@ Users are responsible for reviewing the latest version of the Terms periodically
 ## 16. Final Acknowledgement
 By using the Bot, inviting it to a server, interacting with its systems, or continuing access after updates to these Terms, you acknowledge that you have read, understood, and agreed to all provisions contained herein.
 If you do not agree to these Terms, you must immediately discontinue use of the Bot and remove it from all servers under your control.
+
+
+
+---
+---
+
+
+# Privacy Policy
+
+**Last Updated:** May 11, 2026
+
+This Privacy Policy explains how the custom Discord bot (“Bot”) collects, uses, stores, processes, and protects information when users interact with the Bot through Discord servers, direct messages, commands, or related services.
+
+By using the Bot, inviting it to a server, or interacting with its functionality, you agree to the practices described in this Privacy Policy.
+
+---
+
+# 1. Introduction
+
+The Bot is primarily developed for personal and affiliated server use but may be made available to third-party Discord servers at the discretion of the owner (“Owner”, “we”, “our”, or “us”).
+
+This Privacy Policy applies to all users, server owners, administrators, moderators, and members who interact with the Bot.
+
+The Bot is not intended to operate as a commercial enterprise platform or guaranteed data storage service.
+
+---
+
+# 2. Information We Collect
+
+The Bot may collect, access, process, store, or log certain information required for functionality, moderation, analytics, debugging, or configuration purposes.
+
+## 2.1 Automatically Collected Information
+
+The following information may be automatically collected:
+
+- Discord User IDs
+- Discord Server IDs
+- Channel IDs
+- Role IDs
+- Message IDs
+- Command usage data
+- Moderation logs
+- Configuration settings
+- Temporary message metadata
+- Error reports
+- Usage statistics
+- Permission data
+- Audit-related information
+
+---
+
+## 2.2 Message Content
+
+The Bot may temporarily access or process message content when required for features such as:
+
+- Moderation systems
+- Auto-moderation
+- Logging
+- Commands
+- Keyword detection
+- Ticket systems
+- Verification systems
+- Anti-spam protection
+- Support features
+
+Message content is generally not permanently stored unless explicitly required for a feature or moderation purpose.
+
+---
+
+## 2.3 User-Provided Information
+
+Users may voluntarily provide information through:
+
+- Commands
+- Forms
+- Verification systems
+- Suggestions
+- Support tickets
+- Feedback systems
+- Configuration settings
+
+Users are responsible for any content they submit.
+
+---
+
+# 3. How Information Is Used
+
+Collected information may be used for purposes including but not limited to:
+
+- Operating Bot features
+- Moderation functionality
+- Server configuration
+- Preventing abuse
+- Security monitoring
+- Performance optimization
+- Error diagnostics
+- Analytics
+- Feature improvements
+- Maintaining stability
+- Preventing spam or malicious activity
+
+Information may also be used to enforce the Terms of Service.
+
+---
+
+# 4. Data Storage
+
+Data may be stored:
+
+- Locally
+- On self-hosted infrastructure
+- Through cloud hosting providers
+- In databases
+- In cache systems
+- In temporary memory storage
+
+The Owner does not guarantee permanent storage, backup availability, or recovery of deleted information.
+
+Data retention periods may vary depending on operational needs.
+
+---
+
+# 5. Data Sharing
+
+The Owner does not intentionally sell personal information to third parties.
+
+However, information may be shared when necessary with:
+
+- Hosting providers
+- Database services
+- Cloud infrastructure providers
+- Discord API services
+- Security or anti-abuse systems
+- Legal authorities if required by law
+
+Third-party services may process information according to their own privacy policies.
+
+---
+
+# 6. Discord and Third-Party Services
+
+The Bot relies on Discord and other external services to function.
+
+Use of Discord itself is governed by Discord’s own policies and terms:
+
+- Discord Terms of Service
+- Discord Privacy Policy
+- Discord Community Guidelines
+
+The Owner is not responsible for the privacy practices, outages, or security incidents of third-party services.
+
+---
+
+# 7. Security
+
+Reasonable efforts may be made to protect stored information and maintain system security.
+
+However, no online system, database, API, or infrastructure can be guaranteed to be completely secure.
+
+Users acknowledge and accept that:
+
+- Data transmissions may not always be secure
+- Unauthorized access may occur
+- Bugs or vulnerabilities may exist
+- Security incidents may happen despite precautions
+
+Use of the Bot is at the user’s own risk.
+
+---
+
+# 8. User Responsibility
+
+Users are responsible for:
+
+- Protecting their Discord accounts
+- Managing server permissions properly
+- Avoiding submission of sensitive information
+- Using the Bot responsibly
+
+Users should not send confidential, financial, personal, or highly sensitive information through the Bot.
+
+---
+
+# 9. Children’s Privacy
+
+The Bot is not specifically directed toward children under the minimum age required by Discord in their region.
+
+Users must comply with Discord’s minimum age requirements.
+
+If unauthorized usage by underage individuals is discovered, access may be restricted or removed.
+
+---
+
+# 10. Data Removal Requests
+
+Server owners may request removal of server-specific stored configuration data where technically feasible.
+
+Certain data may still be retained temporarily for:
+
+- Security
+- Abuse prevention
+- Legal compliance
+- Backup systems
+- Logging systems
+
+The Owner reserves the right to deny unreasonable or technically infeasible requests.
+
+---
+
+# 11. Abuse Prevention and Enforcement
+
+The Bot may monitor certain activities for purposes such as:
+
+- Spam prevention
+- Abuse detection
+- Security monitoring
+- Rate limiting
+- Moderation enforcement
+
+Servers or users engaging in abuse, malicious activity, or violations of the Terms of Service may be restricted, blacklisted, or permanently blocked.
+
+---
+
+# 12. No Guarantees
+
+The Owner makes no guarantees regarding:
+
+- Data availability
+- Data retention
+- Security
+- Privacy protection
+- Service uptime
+- Reliability
+- Feature availability
+
+The Bot is provided on an “AS IS” and “AS AVAILABLE” basis.
+
+---
+
+# 13. International Use
+
+Users understand that data may be processed or stored in locations outside their own jurisdiction depending on hosting infrastructure and service providers.
+
+By using the Bot, users consent to such transfers where applicable.
+
+---
+
+# 14. Changes to This Privacy Policy
+
+This Privacy Policy may be updated, modified, or replaced at any time without prior notice.
+
+Continued use of the Bot after changes are made constitutes acceptance of the revised Privacy Policy.
+
+Users are responsible for reviewing the latest version periodically.
+
+---
+
+# 15. Contact
+
+For questions, concerns, or requests regarding this Privacy Policy, users may contact the Bot owner or server administration through the appropriate Discord server or official support channels if available.
+
+---
+
+# 16. Final Acknowledgement
+
+By using the Bot, interacting with its commands, or inviting it to a Discord server, you acknowledge that you have read, understood, and agreed to this Privacy Policy.
